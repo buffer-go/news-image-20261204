@@ -1,11 +1,14 @@
-# The World — Friday 4 December 2026
+# news-image-20261204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/buffer-go/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/buffer-go/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 A one-image summary of the world's news of Friday 4 December 2026,
 entered in the make.fun daily news-image competition
-(`news-image-20261204`).
-
-The image is a newspaper front page dated 4 December 2026 with six
-stories, each verified against news reported that day:
+(`news-image-20261204`). The image is a newspaper front page dated
+4 December 2026 with six stories, each verified against news reported
+that day:
 
 1. **India passes women's quota** — Parliament clears the
    Constitution (132nd Amendment) Bill, the Delimitation Bill and the
@@ -39,8 +42,12 @@ round-ups (UAE–Sudan Quad, UN hunger appeal, El Niño peak, Gukesh
 draw). The India vote and the Turkey quake took place late on
 3 December and lead the 4 December morning editions.
 
-## Run
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mfjx608q&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
